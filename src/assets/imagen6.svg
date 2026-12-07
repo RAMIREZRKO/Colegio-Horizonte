@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 220" width="360" height="220">
+  <defs>
+    <linearGradient id="g5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#196182" />
+      <stop offset="100%" stop-color="#2c8ca8" />
+    </linearGradient>
+  </defs>
+  <rect width="360" height="192" fill="url(#g5)" />
+  <circle cx="320" cy="30" r="75" fill="#5ecbe0" />
+  <rect y="192" width="360" height="28" fill="#0d4166" />
+  <text x="180" y="120" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="24" font-weight="bold">Media técnica</text>
+</svg>
