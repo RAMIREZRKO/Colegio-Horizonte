@@ -1,0 +1,32 @@
+.navbar {
+  background-color: var(--azul-nav);
+  padding: 0 1.5rem;
+}
+
+.navbar-lista {
+  max-width: 1020px;
+  margin: 0 auto;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.navbar-link {
+  display: block;
+  color: var(--blanco);
+  text-decoration: none;
+  padding: 0.75rem 1.3rem;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.navbar-link:hover {
+  background-color: rgba(13, 59, 122, 0.5);
+}
+
+.navbar-link.active {
+  background-color: var(--azul-oscuro);
+  color: var(--amarillo);
+}
