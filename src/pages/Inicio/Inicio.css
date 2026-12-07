@@ -1,0 +1,66 @@
+.hero-card {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2.2rem;
+}
+
+.hero-imagen {
+  width: 100%;
+  height: 195px;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-cuerpo {
+  background-color: #0e2f4f;
+  color: var(--blanco);
+  padding: 1.6rem 2rem;
+}
+
+.hero-cuerpo h2 {
+  font-size: 1.55rem;
+  margin-bottom: 0.4rem;
+}
+
+.hero-cuerpo p {
+  font-size: 0.94rem;
+  color: #dbe4f0;
+  margin-bottom: 1.1rem;
+}
+
+.hero-franja-inferior {
+  height: 22px;
+  background-color: #061830;
+}
+
+.por-que-seccion h2 {
+  color: var(--azul-oscuro);
+  font-size: 1.4rem;
+  margin-bottom: 1.1rem;
+}
+
+.tarjetas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.3rem;
+}
+
+.tarjeta-blanca {
+  background-color: var(--blanco);
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-top: 3px solid var(--amarillo);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.tarjeta-blanca h3 {
+  color: #1f2937;
+  font-size: 1.05rem;
+  margin-bottom: 0.45rem;
+}
+
+.tarjeta-blanca p {
+  color: var(--texto-suave);
+  font-size: 0.9rem;
+}
