@@ -1,5 +1,5 @@
-import imgAdmisiones from '../assets/img/imagen7.svg';
-import './Admisiones.css';
+import imgAdmisiones from '../../assets/img/imagen7.svg';
+import './Admisiones.css';;
 
 function Admisiones() {
   return (

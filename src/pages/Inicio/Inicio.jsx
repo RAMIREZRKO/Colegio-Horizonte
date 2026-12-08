@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import bannerInicio from '../assets/img/imagen2.svg';
+import bannerInicio from '../../assets/img/imagen2.svg';
 import './Inicio.css';
 
 function Inicio() {
