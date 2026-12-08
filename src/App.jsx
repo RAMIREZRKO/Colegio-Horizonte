@@ -1,16 +1,14 @@
 import { Routes, Route } from 'react-router-dom';
 
-// Componentes fijos (fuera de Routes)
-import Header from './components/Header';
-import Navbar from './components/Navbar';
-import Footer from './components/Footer';
+import Header from './components/Header/Header';
+import Navbar from './components/Navbar/Navbar';
+import Footer from './components/Footer/Footer';
 
-// Páginas
-import Inicio from './pages/Inicio';
-import Nosotros from './pages/Nosotros';
-import Programas from './pages/Programas';
-import Admisiones from './pages/Admisiones';
-import Contacto from './pages/Contacto';
+import Inicio from './pages/Inicio/Inicio';
+import Nosotros from './pages/Nosotros/Nosotros';
+import Programas from './pages/Programas/Programas';
+import Admisiones from './pages/Admisiones/Admisiones';
+import Contacto from './pages/Contacto/Contacto';
 
 function App() {
   return (
