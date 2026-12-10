@@ -1,4 +1,4 @@
-import imgHistoria from '../../assets/img/imagen3.svg';
+import imgHistoria from '../../assets/img/nosotros.jpg';
 import './Nosotros.css';
 
 function Nosotros() {

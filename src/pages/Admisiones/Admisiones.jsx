@@ -1,4 +1,4 @@
-import imgAdmisiones from '../../assets/img/imagen7.svg';
+import imgAdmisiones from '../../assets/img/admisiones.jpg';
 import './Admisiones.css';;
 
 function Admisiones() {

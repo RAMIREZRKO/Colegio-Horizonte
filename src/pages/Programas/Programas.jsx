@@ -1,6 +1,6 @@
-import imgPrimaria from '../../assets/img/imagen4.svg';
-import imgSecundaria from '../../assets/img/imagen5.svg';
-import imgMedia from '../../assets/img/imagen6.svg';
+import imgPrimaria from '../../assets/img/primaria.jpg';
+import imgSecundaria from '../../assets/img/secundaria.jpg';
+import imgMedia from '../../assets/img/media.jpg';
 import './Programas.css';
 
 function Programas() {

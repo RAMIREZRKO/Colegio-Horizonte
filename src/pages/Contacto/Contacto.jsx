@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import imgContacto from '../../assets/img/imagen8.svg';
+import imgContacto from '../../assets/img/contacto.jpg';
 import './Contacto.css';
 
 function Contacto() {
