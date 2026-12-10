@@ -1,4 +1,4 @@
-import logo from '../../assets/img/imagen1.svg';
+import logo from '../../assets/img/escudo.svg';
 import './Header.css';
 
 function Header() {
